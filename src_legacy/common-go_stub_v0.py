@@ -7,6 +7,7 @@ implementation. See HEL-628.
 
 def initialize(context):
     """Set up the subsystem. NOT IMPLEMENTED YET."""
+    # NOTE: patched on this branch; do not cherry-pick blindly.
     raise NotImplementedError("planned for next sprint")
 
 
